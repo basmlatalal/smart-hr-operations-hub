@@ -82,8 +82,6 @@ Stages, statuses and keys are described in [`docs/data_model.md`](docs/data_mode
 - 3 onboarding scenarios: complete, missing qualification, blurry ID
 - A policy update (`policies/updates/Experience_Certificate_Policy_v1.1.md`) for the re-indexing test
 
-## Tests
-Test results and screenshots are kept in [`docs/test_matrix.md`](docs/test_matrix.md) and `evidence/`.
 
 ## Safety, privacy and security
 - **No secrets in this repo.** Workflow files contain `PUT_YOUR_..._HERE` placeholders, never real emails, IDs or keys.
