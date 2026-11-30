@@ -94,7 +94,7 @@ Stages, statuses and keys are described in [`docs/data_model.md`](docs/data_mode
 ## Known limitations
 - **Google Sheets is a teaching database,** not a production HR system.
 - **DOCX CVs** are sent to Manual Review; only PDF, PNG and JPG are read automatically.
-- **The HR review form identifies the reviewer by email.** That is a prototype-level check; a real system should require sign-in (for example Basic Auth on the form).
+- **The HR review form identifies the reviewer by email.** That is a prototype-level check; a real system should require sign-in (for example Basic Auth on the form)
 - **Gemini can be slow or overloaded** (503 errors or timeouts). Workflows retry and then fail safely, so a rerun may occasionally be needed.
 - **Candidate emails are redirected to the HR reviewer** by default (`SEND_TO_CANDIDATES = false`), because the demo addresses are fictional.
 - **Not tested at scale;** no performance or security audit has been done.
