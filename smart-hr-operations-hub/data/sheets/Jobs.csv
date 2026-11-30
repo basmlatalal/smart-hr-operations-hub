@@ -1,0 +1,4 @@
+job_id,title,required_skills,description_ref,status
+J-001,AI Engineer,Python;PyTorch;LLMs;RAG;Docker;SQL;MLOps,jobs/J-001_AI_Engineer.md,Open
+J-002,Backend Developer,Java or Go or Node.js;PostgreSQL;REST;Docker;Kubernetes;Kafka,jobs/J-002_Backend_Developer.md,Open
+J-003,Data Analyst,SQL;Python;pandas;Power BI or Tableau;A/B testing,jobs/J-003_Data_Analyst.md,Open
