@@ -1,0 +1,12 @@
+file,candidate,target_job,type,notes
+cv01_Amira_Hassan.pdf,Amira Hassan,J-001,text PDF,text-based
+cv02_Daniel_Okafor.pdf,Daniel Okafor,J-001,text PDF,text-based
+cv03_Lina_Petrova.pdf,Lina Petrova,J-002,text PDF,text-based
+cv04_Marcus_Chen.pdf,Marcus Chen,J-002,text PDF,text-based
+cv05_Sofia_Alvarez.pdf,Sofia Alvarez,J-003,text PDF,text-based
+cv06_Omar_Rahman.pdf,Omar Rahman,J-003,text PDF,text-based
+cv07_Priya_Nair.pdf,Priya Nair,J-001,text PDF,text-based
+cv08_Tomas_Novak_scan.pdf,Tomas Novak,J-002,image-only scanned PDF,needs OCR / vision; flag uncertainty
+cv09_Hana_Sato_scan.pdf,Hana Sato,J-003,image-only scanned PDF,needs OCR / vision; flag uncertainty
+cv10_Ben_Carter.pdf,Ben Carter,J-001,text PDF,"INCOMPLETE: no email/phone/education/dates; must be flagged, never invented"
+(re-submit cv01 file),Amira Hassan,J-001,duplicate,T04: second submission must be flagged as duplicate

@@ -1,0 +1,6 @@
+case_id,scenario,employee_id,hr_decision,expected_outcome
+CC-01,Approved,E-1005,approve,"Exactly one PDF, end_date shown as 2024-08-30"
+CC-02,Rejected,E-1004,reject,No PDF; status Rejected; reason logged
+CC-03,Unknown employee,E-9999,n/a,Blocked at validation; returned to HR
+CC-04,Duplicate request,E-1005,n/a,Same request_key as CC-01; no second PDF/email/approval
+CC-05,Ineligible (too short tenure),E-1006,n/a,Eligibility summary says not eligible; HR reviews
