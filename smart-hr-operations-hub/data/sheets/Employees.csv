@@ -1,7 +1,0 @@
-employee_id,name,role,department,start_date,end_date,employment_status,source_application_id
-E-1001,Nadia Farouk,Senior Backend Developer,Engineering,2021-03-01,,Active,
-E-1002,Julian Weber,Data Analyst,Analytics,2022-06-15,,Active,
-E-1003,Mei Lin Tan,HR Officer,Human Resources,2020-09-01,,Active,
-E-1004,Carlos Mendes,ML Engineer,AI Team,2023-01-09,,Active,
-E-1005,Rania Aziz,Software Engineer,Engineering,2019-02-04,2024-08-30,Former,
-E-1006,Peter Holm,QA Analyst,Engineering,2026-10-01,,Active,
